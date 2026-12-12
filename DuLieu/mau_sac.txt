@@ -77,7 +77,7 @@ amber|màu hổ phách|-|FFBF00
 teal|màu xanh mòng két|-|008080
 # Màu của trái cây
 red apple|quả táo màu đỏ|s:red apple fruit|E53935
-yellow banana|quả chuối màu vàng|s:yellow ripe banana|FDD835
+yellow banana|quả chuối màu vàng|f:Banana-Single.jpg|FDD835
 orange carrot|củ cà rốt màu cam|s:orange carrot|FB8C00
 green pear|quả lê màu xanh|s:green pear fruit|43A047
 purple grapes|chùm nho màu tím|s:purple grapes bunch|8E24AA
@@ -91,18 +91,18 @@ red tomato|quả cà chua màu đỏ|s:red tomato|E53935
 green broccoli|bông cải màu xanh|s:broccoli|43A047
 purple eggplant|quả cà tím|s:purple eggplant|8E24AA
 yellow corn|bắp ngô màu vàng|s:yellow corn cob|FDD835
-brown potato|củ khoai tây màu nâu|s:potato|795548
-white garlic|củ tỏi màu trắng|s:white garlic|FFFFFF
-green cucumber|quả dưa leo màu xanh|s:green cucumber|43A047
-red chili|quả ớt màu đỏ|s:red chili pepper|E53935
+brown potato|củ khoai tây màu nâu|f:Patates.jpg|795548
+white garlic|củ tỏi màu trắng|f:WhiteGarlic01 ST 10.JPG|FFFFFF
+green cucumber|quả dưa leo màu xanh|f:Cucumber picture.jpg|43A047
+red chili|quả ớt màu đỏ|f:Red Chili Pepper.jpg|E53935
 orange pumpkin|quả bí ngô màu cam|s:orange pumpkin|FB8C00
 green lettuce|rau xà lách màu xanh|s:green lettuce|43A047
 # Màu của con vật
 black cat|con mèo màu đen|Black cat|111111
-white rabbit|con thỏ màu trắng|s:white rabbit|FFFFFF
+white rabbit|con thỏ màu trắng|f:Domestic white rabbit sitting in a meadow.jpg|FFFFFF
 brown bear|con gấu màu nâu|Brown bear|795548
-pink pig|con heo màu hồng|s:pink pig|F06292
-yellow chick|gà con màu vàng|s:yellow chick|FDD835
+pink pig|con heo màu hồng|f:Pink Hog (2788808480).jpg|F06292
+yellow chick|gà con màu vàng|f:Chick05.jpg|FDD835
 green frog|con ếch màu xanh|s:green frog|43A047
 gray elephant|con voi màu xám|African bush elephant|9E9E9E
 orange fox|con cáo màu cam|Red fox|FB8C00
@@ -116,7 +116,7 @@ green tree|cây màu xanh|s:green tree|43A047
 red rose|hoa hồng màu đỏ|s:red rose flower|E53935
 yellow sunflower|hoa hướng dương màu vàng|s:sunflower|FDD835
 green leaf|chiếc lá màu xanh|s:green leaf|43A047
-blue sea|biển màu xanh|s:blue sea|1E88E5
+blue sea|biển màu xanh|f:The deep blue sea (6834127561).jpg|1E88E5
 brown soil|đất màu nâu|s:brown soil|795548
 white snow|tuyết màu trắng|s:white snow|FFFFFF
 # Màu của đồ ăn

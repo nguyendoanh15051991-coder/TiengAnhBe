@@ -23,7 +23,7 @@ pediatrician|bác sĩ nhi khoa|
 # An ninh và cứu hộ
 police officer|cảnh sát|
 firefighter|lính cứu hỏa|
-soldier|bộ đội|s:soldier uniform parade
+soldier|bộ đội|f:Soldiers of Vietnam People's Army.jpg
 security guard|nhân viên bảo vệ|Security guard
 lifeguard|nhân viên cứu hộ bể bơi|Lifeguard
 detective|thám tử|
@@ -33,7 +33,7 @@ traffic police|cảnh sát giao thông|s:traffic police officer directing
 rescue worker|nhân viên cứu nạn|s:rescue workers team
 # Ăn uống
 chef|bếp trưởng|
-cook|người nấu ăn|s:cook kitchen cooking
+cook|người nấu ăn|f:Grandmother preparing food inside traditional kitchen (edited).jpg
 baker|thợ làm bánh mì|Baker
 waiter|nam phục vụ bàn|Waiting staff
 waitress|nữ phục vụ bàn|s:waitress serving restaurant
@@ -51,7 +51,7 @@ shepherd|người chăn cừu|
 beekeeper|người nuôi ong|
 forest ranger|kiểm lâm|Park ranger
 lumberjack|thợ đốn gỗ|
-breeder|người chăn nuôi|s:farmer feeding livestock
+breeder|người chăn nuôi|f:Feeding the pigs.JPG
 miner|thợ mỏ|Miner
 # Xây dựng và sửa chữa
 builder|thợ xây|Construction worker
@@ -79,7 +79,7 @@ delivery driver|người giao hàng|s:delivery man parcel
 scientist|nhà khoa học|
 astronaut|phi hành gia|
 programmer|lập trình viên|
-inventor|nhà phát minh|
+inventor|nhà phát minh|s:inventor workshop
 mathematician|nhà toán học|
 biologist|nhà sinh học|
 chemist|nhà hóa học|
@@ -104,7 +104,7 @@ drummer|tay trống|s:drummer drum kit
 violinist|nghệ sĩ vĩ cầm|s:violinist playing violin
 composer|nhà soạn nhạc|s:composer writing music
 conductor|nhạc trưởng|s:orchestra conductor
-magician|ảo thuật gia|
+magician|ảo thuật gia|s:magician performing magic trick
 clown|chú hề|
 acrobat|diễn viên nhào lộn|
 comedian|diễn viên hài|
@@ -150,7 +150,7 @@ cameraman|người quay phim|Camera operator
 editor|biên tập viên|s:editor working newsroom
 designer|nhà thiết kế|s:designer drawing sketches
 model|người mẫu|s:fashion show catwalk dress
-translator|biên dịch viên|
+translator|biên dịch viên|s:translator working dictionary
 publisher|nhà xuất bản|s:publishing house books office
 # Nghề thú vị khác
 tour guide|hướng dẫn viên du lịch|Tour guide

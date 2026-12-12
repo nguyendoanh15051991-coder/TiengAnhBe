@@ -4,22 +4,22 @@ bus|xe buýt|
 truck|xe tải|
 bicycle|xe đạp|
 motorbike|xe máy|
-taxi|xe taxi|
+taxi|xe taxi|f:Bangkok Toyota Corolla Altis yellow taxi.JPG
 van|xe tải nhỏ|Van
 scooter|xe tay ga|Scooter (motorcycle)
 train|tàu hỏa|Train
 airplane|máy bay|
 # Xe cứu giúp
-ambulance|xe cứu thương|
+ambulance|xe cứu thương|f:AMR Ford E-350 Ambulance.jpg
 fire engine|xe cứu hỏa|
 police car|xe cảnh sát|
 police motorcycle|mô tô cảnh sát|
 rescue boat|thuyền cứu hộ|
-lifeboat|xuồng cứu sinh|
+lifeboat|xuồng cứu sinh|f:Minehead Lifeboat B-824 Richard and Elizabeth Deaves at sea.jpg
 rescue helicopter|trực thăng cứu hộ|
 tow truck|xe kéo cứu hộ|
-air ambulance|máy bay cứu thương|
-fireboat|tàu cứu hỏa|
+air ambulance|máy bay cứu thương|Air medical services
+fireboat|tàu cứu hỏa|f:Fire boat showing off in Deep Bay.jpg
 # Xe công trường
 excavator|máy xúc|
 bulldozer|xe ủi|
@@ -39,7 +39,7 @@ garbage truck|xe chở rác|
 road sweeper|xe quét đường|Street sweeper
 water truck|xe chở nước|s:water tanker truck
 tanker truck|xe bồn|Tank truck
-car carrier|xe chở ô tô|
+car carrier|xe chở ô tô|f:Isuzu Giga, Car transporter.jpg
 snowplow|xe cào tuyết|
 mail truck|xe thư|s:postal delivery truck
 # Xe chở khách
@@ -52,18 +52,18 @@ tram|xe điện mặt đất|Tram
 limousine|xe li mô din|
 shuttle bus|xe trung chuyển|s:shuttle bus
 sleeper bus|xe giường nằm|Sleeper bus
-tour bus|xe du lịch|Tour bus service
+tour bus|xe du lịch|f:Coach bus in Lefkada, Mercedes Tourismo V8.JPG
 # Các loại ô tô
-sedan|xe sê đan|
+sedan|xe sê đan|f:2012 Toyota Camry SE V6 XV50 Sedan.jpg
 sports car|ô tô thể thao|
 SUV|ô tô gầm cao|Sport utility vehicle
 jeep|xe gíp|Jeep
 pickup truck|xe bán tải|
 convertible|ô tô mui trần|Convertible
-racing car|xe đua|s:racing car track
+racing car|xe đua|f:BMW Formula 1 race car.jpg
 electric car|ô tô điện|
 camper van|xe cắm trại|
-trailer|xe rơ moóc|Trailer (vehicle)
+trailer|xe rơ moóc|f:Tractor - Massey Ferguson 8290 - towing trailer.jpg
 # Xe nhỏ
 tricycle|xe ba bánh|
 electric bicycle|xe đạp điện|
@@ -74,9 +74,9 @@ kick scooter|xe trượt|
 skateboard|ván trượt|
 roller skates|giày trượt pa tanh|
 wheelchair|xe lăn|
-stroller|xe đẩy em bé|Baby transport
+stroller|xe đẩy em bé|f:BabyCarriage 20210711 130332.jpg
 # Trên đường ray
-subway|tàu điện ngầm|
+subway|tàu điện ngầm|f:Seoulmetro 5000 series subway train.jpg
 high-speed train|tàu cao tốc|
 steam train|tàu hơi nước|
 freight train|tàu chở hàng|
@@ -96,7 +96,7 @@ canoe|xuồng ca nô|
 kayak|thuyền kay ắc|
 yacht|du thuyền|
 submarine|tàu ngầm|
-raft|bè|Raft
+raft|bè|f:Ferry River. Man & bamboo raft. West of Kingston (24442453098).jpg
 # Trên mặt nước 2
 cruise ship|tàu du lịch biển|
 cargo ship|tàu chở hàng trên biển|
@@ -116,9 +116,9 @@ hot air balloon|khinh khí cầu|
 airship|khí cầu|
 seaplane|thủy phi cơ|
 rocket|tên lửa|
-spaceship|tàu vũ trụ|
+spaceship|tàu vũ trụ|s:spacecraft in orbit
 parachute|cái dù nhảy|
-drone|máy bay không người lái|
+drone|máy bay không người lái|f:DJI Phantom 4Pro 04-2017 img3 in flight.jpg
 # Bến và trạm
 airport|sân bay|
 train station|nhà ga|
@@ -131,14 +131,14 @@ runway|đường băng|Runway
 platform|sân ga|Railway platform
 ticket|tấm vé|s:train ticket
 # Đường sá
-road|con đường|s:country road asphalt
+road|con đường|f:Country Road.jpg
 street|đường phố|s:city street
 highway|đường cao tốc|
 bridge|cây cầu|
 tunnel|đường hầm|
 sidewalk|vỉa hè|
 crosswalk|vạch sang đường|
-intersection|ngã tư|
+intersection|ngã tư|Intersection (road)
 roundabout|vòng xuyến|
 railway track|đường ray|Track (rail transport)
 # An toàn giao thông

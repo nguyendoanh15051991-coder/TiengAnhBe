@@ -1,7 +1,7 @@
 # Phòng khách
 table|cái bàn|Table (furniture)
 chair|cái ghế|Chair
-sofa|ghế sô pha|
+sofa|ghế sô pha|Couch
 television|ti vi|Television set
 lamp|cái đèn|s:table lamp
 clock|đồng hồ treo tường|s:wall clock
@@ -24,9 +24,9 @@ hanger|móc áo|Clothes hanger
 refrigerator|tủ lạnh|
 stove|bếp nấu|Kitchen stove
 oven|lò nướng|s:kitchen oven
-microwave|lò vi sóng|
+microwave|lò vi sóng|f:Microwave oven.jpg
 rice cooker|nồi cơm điện|
-blender|máy xay sinh tố|
+blender|máy xay sinh tố|f:Vitamix Blender.jpg
 kettle|ấm đun nước|
 toaster|máy nướng bánh mì|
 sink|bồn rửa|Sink
@@ -36,14 +36,14 @@ pot|cái nồi|s:cooking pot
 pan|cái chảo|Frying pan
 knife|con dao|Kitchen knife
 cutting board|cái thớt|
-spatula|cái xẻng lật|Spatula
-ladle|cái muôi|
+spatula|cái xẻng lật|f:Kitchen-spatula.jpg
+ladle|cái muôi|f:Ladle melamine 18j07.JPG
 strainer|cái rây lọc|Sieve
 basket|cái giỏ|Basket
 lid|cái vung|s:pot lid
 apron|cái tạp dề|
 # Trên bàn ăn
-bowl|cái bát|Bowl
+bowl|cái bát|f:Empty white bowl.png
 plate|cái đĩa|Plate (dishware)
 spoon|cái thìa|
 fork|cái nĩa|
@@ -57,7 +57,7 @@ tray|cái khay|Tray
 toothbrush|bàn chải đánh răng|
 toothpaste|kem đánh răng|
 soap|xà phòng|
-shampoo|dầu gội đầu|
+shampoo|dầu gội đầu|f:Dove Shampoo.jpg
 towel|khăn tắm|
 comb|cái lược|
 shower|vòi hoa sen|s:shower head water
@@ -69,21 +69,21 @@ broom|cái chổi|Broom
 mop|cây lau nhà|
 bucket|cái xô|
 dustpan|cái hót rác|
-trash can|thùng rác|
+trash can|thùng rác|Waste container
 vacuum cleaner|máy hút bụi|
-sponge|miếng bọt biển|
+sponge|miếng bọt biển|f:Small yellow green sponge.jpg
 rag|giẻ lau|s:cleaning cloth rag
 detergent|bột giặt|s:laundry detergent powder
 washing machine|máy giặt|
 # Đồ điện
 fan|quạt máy|s:electric fan
 air conditioner|máy lạnh|
-light bulb|bóng đèn|
+light bulb|bóng đèn|Incandescent light bulb
 iron|bàn ủi|Clothes iron
 hair dryer|máy sấy tóc|
 heater|máy sưởi|s:electric heater
 socket|ổ cắm điện|AC power plugs and sockets
-plug|phích cắm|s:electric power plug
+plug|phích cắm|f:Power cord.jpg
 switch|công tắc|Light switch
 battery|cục pin|s:AA batteries
 # Đồ dùng học tập
@@ -92,17 +92,17 @@ notebook|quyển vở|
 pencil|bút chì|
 pen|bút mực|Ballpoint pen
 eraser|cục tẩy|
-ruler|thước kẻ|Ruler
-school bag|cặp sách|
+ruler|thước kẻ|f:Ruler.jpg
+school bag|cặp sách|f:School bag backpack.jpg
 scissors|cái kéo|
 glue|keo dán|s:glue bottle school
 pencil case|hộp bút|
 # Đồ công nghệ
 phone|điện thoại|Smartphone
-computer|máy vi tính|Desktop computer
+computer|máy vi tính|f:RGB desktop computer setup with keyboard and monitor.jpg
 laptop|máy tính xách tay|
 tablet|máy tính bảng|Tablet computer
-keyboard|bàn phím|Computer keyboard
+keyboard|bàn phím|f:Standard white computer keyboard.jpg
 computer mouse|chuột máy tính|Computer mouse
 headphones|tai nghe|
 camera|máy ảnh|
@@ -112,13 +112,13 @@ remote control|điều khiển từ xa|
 shirt|áo sơ mi|Dress shirt
 T-shirt|áo thun|
 pants|quần dài|Trousers
-shorts|quần đùi|Shorts
+shorts|quần đùi|f:Shorts (clothing).jpg
 dress|váy liền|Dress
 skirt|chân váy|
 jacket|áo khoác|
 sweater|áo len|Sweater
 pajamas|đồ ngủ|
-uniform|đồng phục|s:school uniform clothes
+uniform|đồng phục|f:School uniform.jpg
 # Giày dép và phụ kiện
 shoes|đôi giày|Shoe
 sandals|đôi dép quai hậu|
@@ -136,7 +136,7 @@ raincoat|áo mưa|
 wallet|cái ví|
 handbag|túi xách|
 suitcase|va li|
-key|chìa khóa|
+key|chìa khóa|f:Key.agr.jpg
 lock|ổ khóa|Padlock
 watch|đồng hồ đeo tay|Watch
 face mask|khẩu trang|Surgical mask
@@ -154,10 +154,10 @@ thread|sợi chỉ|Thread (yarn)
 tape|băng dính|Adhesive tape
 # Nhà cửa và đồ chơi
 door|cửa ra vào|
-window|cửa sổ|
+window|cửa sổ|f:Window.jpg
 stairs|cầu thang|Stairs
 shelf|cái kệ|Shelf (storage)
-box|cái hộp|Box
+box|cái hộp|f:Cardboard box.jpg
 candle|cây nến|
 toy|đồ chơi|Toy
 doll|búp bê|Doll

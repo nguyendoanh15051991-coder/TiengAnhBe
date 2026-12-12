@@ -1,5 +1,5 @@
 # Thú cưng
-dog|con chó|
+dog|con chó|f:Golden retriever.jpg
 cat|con mèo|
 fish|con cá|s:freshwater fish swimming
 bird|con chim|s:small bird perched
@@ -18,10 +18,10 @@ goat|con dê|
 chicken|con gà|
 duck|con vịt|Mallard
 rooster|gà trống|Rooster
-hen|gà mái|s:hen chicken farm
+hen|gà mái|f:Hen chicken.jpg
 chick|gà con|s:baby chicken chick
 # Nông trại 2
-buffalo|con trâu|
+buffalo|con trâu|f:Trâu Việt Nam.jpg
 donkey|con lừa|
 goose|con ngỗng|
 turkey|gà tây|s:domestic turkey bird
@@ -30,7 +30,7 @@ lamb|cừu non|s:lamb young sheep
 piglet|heo con|Piglet
 duckling|vịt con|s:duckling
 foal|ngựa con|Foal
-ox|con bò đực|Ox
+ox|con bò đực|f:Eddu ox.JPG
 # Trong rừng 1
 lion|sư tử|
 tiger|con hổ|
@@ -162,4 +162,4 @@ gecko|tắc kè|
 chameleon|tắc kè hoa|
 iguana|kỳ nhông|
 python|con trăn|s:python snake
-dinosaur|khủng long|s:dinosaur model museum
+dinosaur|khủng long|f:Tyrannosaurus model at NHM.jpg
