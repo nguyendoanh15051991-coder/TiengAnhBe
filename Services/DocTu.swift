@@ -25,6 +25,14 @@ enum KhoaCaiDat {
     static let tocDo = "tocDo"
     static let giongViet = "giongViet"
     static let giongAnh = "giongAnh"
+    static let amLuongViet = "amLuongViet"
+    static let amLuongAnh = "amLuongAnh"
+}
+
+/// iPhone chỉ cho tối đa 100%, nên tiếng Việt đặt nhỏ hơn để tiếng Anh nghe rõ
+enum AmLuongMacDinh {
+    static let viet = 0.6
+    static let anh = 1.0
 }
 
 /// Đọc tiếng Việt, nghỉ 1,5 giây, đọc tiếng Anh, chờ 3 giây rồi báo xong
@@ -42,8 +50,10 @@ final class DocTu: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
 
     func doc(_ tu: TuVung, khiXong: (() -> Void)? = nil) {
         dung()
-        let viet = taoCau(tu.viet, ngonNgu: "vi-VN", khoaGiong: KhoaCaiDat.giongViet, tocDoGoc: 0.42)
-        let anh = taoCau(tu.anh, ngonNgu: "en-US", khoaGiong: KhoaCaiDat.giongAnh, tocDoGoc: 0.38)
+        let viet = taoCau(tu.viet, ngonNgu: "vi-VN", khoaGiong: KhoaCaiDat.giongViet, tocDoGoc: 0.42,
+                          khoaAmLuong: KhoaCaiDat.amLuongViet, amLuongMacDinh: AmLuongMacDinh.viet)
+        let anh = taoCau(tu.anh, ngonNgu: "en-US", khoaGiong: KhoaCaiDat.giongAnh, tocDoGoc: 0.38,
+                         khoaAmLuong: KhoaCaiDat.amLuongAnh, amLuongMacDinh: AmLuongMacDinh.anh)
 
         noi(viet) { [weak self] in
             self?.hen(sau: 1.5) {
@@ -62,7 +72,8 @@ final class DocTu: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
         mayDoc.stopSpeaking(at: .immediate)
     }
 
-    private func taoCau(_ chu: String, ngonNgu: String, khoaGiong: String, tocDoGoc: Float) -> AVSpeechUtterance {
+    private func taoCau(_ chu: String, ngonNgu: String, khoaGiong: String, tocDoGoc: Float,
+                        khoaAmLuong: String, amLuongMacDinh: Double) -> AVSpeechUtterance {
         let caiDat = UserDefaults.standard
         let kieu = KieuGiong(rawValue: caiDat.string(forKey: KhoaCaiDat.kieuGiong) ?? "") ?? .coGiao
         let tocDo = caiDat.object(forKey: KhoaCaiDat.tocDo) as? Double ?? 1.0
@@ -72,6 +83,7 @@ final class DocTu: NSObject, ObservableObject, AVSpeechSynthesizerDelegate {
         cau.voice = AVSpeechSynthesisVoice(identifier: maGiong) ?? AVSpeechSynthesisVoice(language: ngonNgu)
         cau.rate = tocDoGoc * Float(tocDo)
         cau.pitchMultiplier = kieu.caoDo
+        cau.volume = Float(caiDat.object(forKey: khoaAmLuong) as? Double ?? amLuongMacDinh)
         return cau
     }
 
