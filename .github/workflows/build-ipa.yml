@@ -1,0 +1,66 @@
+name: Build iOS IPA
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: macos-15-intel
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Lấy lại ảnh đã tải ở lần build trước
+        uses: actions/cache/restore@v4
+        with:
+          path: HinhTai
+          key: hinh-${{ github.run_id }}
+          restore-keys: hinh-
+
+      - name: Tải ảnh thật từ Wikimedia
+        run: python3 tai_hinh.py
+
+      - name: Lưu ảnh cho lần build sau
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: HinhTai
+          key: hinh-${{ github.run_id }}
+
+      - name: Tải lên trang xem ảnh để kiểm tra
+        uses: actions/upload-artifact@v4
+        with:
+          name: KiemTraHinh
+          path: |
+            KiemTra
+            HinhTai
+
+      - name: Cài đặt XcodeGen và tạo Project
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Build ứng dụng (Unsigned)
+        run: |
+          xcodebuild -project TiengAnhBe.xcodeproj \
+            -scheme TiengAnhBe \
+            -configuration Release \
+            -sdk iphoneos \
+            CODE_SIGN_IDENTITY="" \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGNING_ALLOWED=NO \
+            build CONFIGURATION_BUILD_DIR=build
+
+      - name: Đóng gói thành file .ipa
+        run: |
+          mkdir -p Payload
+          cp -r build/TiengAnhBe.app Payload/
+          zip -r TiengAnhBe.ipa Payload
+
+      - name: Tải lên file IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: TiengAnhBe-IPA
+          path: TiengAnhBe.ipa
