@@ -1,0 +1,165 @@
+# Thú cưng
+dog|con chó|
+cat|con mèo|
+fish|con cá|s:freshwater fish swimming
+bird|con chim|s:small bird perched
+rabbit|con thỏ|
+hamster|chuột hamster|Syrian hamster
+turtle|con rùa|Turtle
+parrot|con vẹt|
+puppy|chó con|Puppy
+kitten|mèo con|Kitten
+# Nông trại 1
+cow|con bò|Cattle
+pig|con heo|
+horse|con ngựa|Horse
+sheep|con cừu|
+goat|con dê|
+chicken|con gà|
+duck|con vịt|Mallard
+rooster|gà trống|Rooster
+hen|gà mái|s:hen chicken farm
+chick|gà con|s:baby chicken chick
+# Nông trại 2
+buffalo|con trâu|
+donkey|con lừa|
+goose|con ngỗng|
+turkey|gà tây|s:domestic turkey bird
+calf|con bê|s:calf young cattle
+lamb|cừu non|s:lamb young sheep
+piglet|heo con|Piglet
+duckling|vịt con|s:duckling
+foal|ngựa con|Foal
+ox|con bò đực|Ox
+# Trong rừng 1
+lion|sư tử|
+tiger|con hổ|
+elephant|con voi|
+monkey|con khỉ|
+bear|con gấu|Brown bear
+giraffe|hươu cao cổ|
+zebra|ngựa vằn|Zebra
+wolf|chó sói|
+fox|con cáo|
+deer|con hươu|Deer
+# Trong rừng 2
+panda|gấu trúc|Giant panda
+gorilla|khỉ đột|
+leopard|báo hoa mai|
+cheetah|báo săn|
+rhinoceros|tê giác|
+hippopotamus|hà mã|
+kangaroo|chuột túi|
+koala|gấu túi|
+camel|lạc đà|
+crocodile|cá sấu|
+# Thú nhỏ
+squirrel|con sóc|
+hedgehog|nhím gai|European hedgehog
+porcupine|nhím lông|
+raccoon|gấu mèo|
+skunk|chồn hôi|Striped skunk
+otter|rái cá|Otter
+beaver|hải ly|
+sloth|con lười|
+bat|con dơi|Bat
+mouse|con chuột|House mouse
+# Động vật hoang dã
+hyena|linh cẩu|
+jaguar|báo đốm|
+bison|bò rừng|American bison
+moose|nai sừng tấm|Moose
+reindeer|tuần lộc|
+antelope|linh dương|
+orangutan|đười ươi|
+chimpanzee|tinh tinh|
+anteater|thú ăn kiến|Giant anteater
+armadillo|con tê tê Mỹ|Armadillo
+# Chim 1
+eagle|đại bàng|
+owl|cú mèo|
+penguin|chim cánh cụt|
+swan|thiên nga|Mute swan
+peacock|con công|Indian peafowl
+flamingo|hồng hạc|
+pigeon|chim bồ câu|Rock dove
+sparrow|chim sẻ|House sparrow
+crow|con quạ|Carrion crow
+woodpecker|chim gõ kiến|
+# Chim 2
+swallow|chim én|Barn swallow
+seagull|chim hải âu|Gull
+ostrich|đà điểu|
+hummingbird|chim ruồi|
+canary|chim hoàng yến|Domestic canary
+pelican|chim bồ nông|
+stork|con cò|
+heron|con diệc|
+vulture|kền kền|
+falcon|chim cắt|
+# Dưới biển 1
+whale|cá voi|
+shark|cá mập|
+dolphin|cá heo|
+octopus|bạch tuộc|
+squid|con mực|Squid
+crab|con cua|
+lobster|tôm hùm|
+shrimp|con tôm|
+jellyfish|con sứa|Jellyfish
+starfish|sao biển|
+# Dưới biển 2
+seahorse|cá ngựa|
+seal|hải cẩu|Harbor seal
+walrus|hải tượng|
+sea lion|sư tử biển|
+sea turtle|rùa biển|Sea turtle
+oyster|con hàu|Oyster
+clam|con nghêu|Clam
+coral|san hô|Coral reef
+eel|con lươn|Eel
+stingray|cá đuối|
+# Các loài cá
+goldfish|cá vàng|
+carp|cá chép|Common carp
+catfish|cá trê|Catfish
+salmon|cá hồi|s:salmon fish
+tuna|cá ngừ|s:tuna fish swimming
+clownfish|cá hề|Amphiprioninae
+pufferfish|cá nóc|Tetraodontidae
+swordfish|cá kiếm|
+snakehead fish|cá lóc|Channa striata
+tilapia|cá rô phi|
+# Côn trùng
+ant|con kiến|
+bee|con ong|
+butterfly|con bướm|
+ladybug|bọ rùa|Coccinellidae
+dragonfly|chuồn chuồn|
+grasshopper|châu chấu|
+cricket|con dế|Cricket (insect)
+mosquito|con muỗi|
+fly|con ruồi|Housefly
+cockroach|con gián|
+# Con vật bé xíu
+caterpillar|sâu bướm|
+snail|ốc sên|
+worm|con giun|Earthworm
+spider|con nhện|
+scorpion|bọ cạp|
+centipede|con rết|
+firefly|đom đóm|
+beetle|bọ cánh cứng|
+moth|bướm đêm|Moth
+termite|con mối|
+# Bò sát và ếch
+snake|con rắn|
+lizard|thằn lằn|
+frog|con ếch|
+toad|con cóc|
+tadpole|nòng nọc|
+gecko|tắc kè|
+chameleon|tắc kè hoa|
+iguana|kỳ nhông|
+python|con trăn|s:python snake
+dinosaur|khủng long|s:dinosaur model museum

@@ -1,0 +1,165 @@
+# Màu cơ bản
+red|màu đỏ|-|E53935
+blue|màu xanh dương|-|1E88E5
+yellow|màu vàng|-|FDD835
+green|màu xanh lá|-|43A047
+orange|màu cam|-|FB8C00
+purple|màu tím|-|8E24AA
+pink|màu hồng|-|F06292
+brown|màu nâu|-|795548
+black|màu đen|-|111111
+white|màu trắng|-|FFFFFF
+# Thêm màu mới
+gray|màu xám|-|9E9E9E
+violet|màu tím violet|-|7F00FF
+indigo|màu chàm|-|3F51B5
+turquoise|màu xanh ngọc|-|40E0D0
+beige|màu be|-|F5F5DC
+gold|màu vàng kim|-|FFD700
+silver|màu bạc|-|C0C0C0
+cyan|màu xanh lơ|-|00BCD4
+magenta|màu hồng cánh sen|-|FF00FF
+lime|màu xanh nõn chuối|-|C6FF00
+# Màu đẹp
+maroon|màu đỏ nâu|-|800000
+navy|màu xanh hải quân|-|001F5B
+olive|màu xanh ô liu|-|808000
+coral|màu hồng san hô|-|FF7F50
+peach|màu hồng đào|-|FFCBA4
+lavender|màu tím oải hương|-|B39DDB
+mint|màu xanh bạc hà|-|98FF98
+cream|màu kem|-|FFFDD0
+ivory|màu trắng ngà|-|FFFFF0
+khaki|màu kaki|-|C3B091
+# Màu nhạt
+light red|màu đỏ nhạt|-|FF8A80
+light blue|màu xanh dương nhạt|-|90CAF9
+light yellow|màu vàng nhạt|-|FFF59D
+light green|màu xanh lá nhạt|-|A5D6A7
+light orange|màu cam nhạt|-|FFCC80
+light purple|màu tím nhạt|-|CE93D8
+light pink|màu hồng nhạt|-|F8BBD0
+light brown|màu nâu nhạt|-|BCAAA4
+light gray|màu xám nhạt|-|E0E0E0
+sky blue|màu xanh da trời|-|87CEEB
+# Màu đậm
+dark red|màu đỏ đậm|-|8B0000
+dark blue|màu xanh dương đậm|-|0D47A1
+dark yellow|màu vàng đậm|-|C9A100
+dark green|màu xanh lá đậm|-|1B5E20
+dark orange|màu cam đậm|-|E65100
+dark purple|màu tím đậm|-|4A148C
+dark pink|màu hồng đậm|-|C2185B
+dark brown|màu nâu đậm|-|3E2723
+dark gray|màu xám đậm|-|424242
+sea blue|màu xanh nước biển|-|006994
+# Màu theo đồ vật 1
+lemon yellow|màu vàng chanh|-|FFF44F
+leaf green|màu xanh lá cây non|-|7CB342
+grass green|màu xanh cỏ|-|4C9A2A
+chocolate brown|màu nâu sô cô la|-|5D3A1A
+coffee brown|màu nâu cà phê|-|6F4E37
+ruby red|màu đỏ ru bi|-|9B111E
+cherry red|màu đỏ anh đào|-|D2042D
+rose pink|màu hồng cánh hoa|-|FF66B2
+royal blue|màu xanh hoàng gia|-|4169E1
+emerald green|màu xanh ngọc lục bảo|-|50C878
+# Màu theo đồ vật 2
+snow white|màu trắng tuyết|-|FFFAFA
+charcoal|màu đen than|-|36454F
+mustard|màu vàng mù tạt|-|E1AD01
+salmon pink|màu hồng cá hồi|-|FA8072
+plum|màu tím mận|-|8E4585
+aqua|màu xanh nước|-|7FFFD4
+bronze|màu đồng thiếc|-|CD7F32
+copper|màu đồng đỏ|-|B87333
+amber|màu hổ phách|-|FFBF00
+teal|màu xanh mòng két|-|008080
+# Màu của trái cây
+red apple|quả táo màu đỏ|s:red apple fruit|E53935
+yellow banana|quả chuối màu vàng|s:yellow ripe banana|FDD835
+orange carrot|củ cà rốt màu cam|s:orange carrot|FB8C00
+green pear|quả lê màu xanh|s:green pear fruit|43A047
+purple grapes|chùm nho màu tím|s:purple grapes bunch|8E24AA
+pink peach|quả đào màu hồng|s:peach fruit|F06292
+red strawberry|quả dâu màu đỏ|s:red strawberry|E53935
+yellow lemon|quả chanh màu vàng|s:yellow lemon fruit|FDD835
+red watermelon|dưa hấu ruột đỏ|s:watermelon slice red|E53935
+brown coconut|quả dừa màu nâu|s:brown coconut|795548
+# Màu của rau củ
+red tomato|quả cà chua màu đỏ|s:red tomato|E53935
+green broccoli|bông cải màu xanh|s:broccoli|43A047
+purple eggplant|quả cà tím|s:purple eggplant|8E24AA
+yellow corn|bắp ngô màu vàng|s:yellow corn cob|FDD835
+brown potato|củ khoai tây màu nâu|s:potato|795548
+white garlic|củ tỏi màu trắng|s:white garlic|FFFFFF
+green cucumber|quả dưa leo màu xanh|s:green cucumber|43A047
+red chili|quả ớt màu đỏ|s:red chili pepper|E53935
+orange pumpkin|quả bí ngô màu cam|s:orange pumpkin|FB8C00
+green lettuce|rau xà lách màu xanh|s:green lettuce|43A047
+# Màu của con vật
+black cat|con mèo màu đen|Black cat|111111
+white rabbit|con thỏ màu trắng|s:white rabbit|FFFFFF
+brown bear|con gấu màu nâu|Brown bear|795548
+pink pig|con heo màu hồng|s:pink pig|F06292
+yellow chick|gà con màu vàng|s:yellow chick|FDD835
+green frog|con ếch màu xanh|s:green frog|43A047
+gray elephant|con voi màu xám|African bush elephant|9E9E9E
+orange fox|con cáo màu cam|Red fox|FB8C00
+blue whale|cá voi xanh|Blue whale|1E88E5
+black spider|con nhện màu đen|s:black spider|111111
+# Màu của thiên nhiên
+blue sky|bầu trời màu xanh|s:clear blue sky|87CEEB
+white cloud|đám mây màu trắng|s:white cumulus cloud|FFFFFF
+yellow sun|mặt trời màu vàng|s:yellow sun sky|FDD835
+green tree|cây màu xanh|s:green tree|43A047
+red rose|hoa hồng màu đỏ|s:red rose flower|E53935
+yellow sunflower|hoa hướng dương màu vàng|s:sunflower|FDD835
+green leaf|chiếc lá màu xanh|s:green leaf|43A047
+blue sea|biển màu xanh|s:blue sea|1E88E5
+brown soil|đất màu nâu|s:brown soil|795548
+white snow|tuyết màu trắng|s:white snow|FFFFFF
+# Màu của đồ ăn
+white rice|cơm trắng|s:cooked white rice bowl|FFFFFF
+brown bread|bánh mì màu nâu|Brown bread|795548
+white egg|quả trứng màu trắng|s:white chicken egg|FFFFFF
+yellow cheese|phô mai màu vàng|s:yellow cheese|FDD835
+white milk|sữa màu trắng|s:glass of milk|FFFFFF
+brown chocolate|sô cô la màu nâu|s:chocolate bar|795548
+yellow butter|bơ màu vàng|s:butter|FDD835
+red meat|thịt màu đỏ|s:raw beef meat|E53935
+golden honey|mật ong vàng óng|s:honey jar|FFB300
+brown cookie|bánh quy màu nâu|s:cookie|795548
+# Màu của đồ vật
+red balloon|bóng bay màu đỏ|s:red balloon|E53935
+blue book|quyển sách màu xanh dương|s:blue book cover|1E88E5
+green book|quyển sách màu xanh lá|s:green book cover|43A047
+orange book|quyển sách màu cam|s:orange book cover|FB8C00
+yellow pencil|bút chì màu vàng|s:yellow pencil|FDD835
+red car|ô tô màu đỏ|s:red car|E53935
+red fire engine|xe cứu hỏa màu đỏ|s:red fire engine|E53935
+white paper|tờ giấy màu trắng|s:blank white paper sheet|FFFFFF
+brown box|cái hộp màu nâu|s:cardboard box|795548
+pink bow|cái nơ màu hồng|s:pink ribbon bow|F06292
+# Trái tim nhiều màu
+red heart|trái tim màu đỏ|-tim|E53935
+blue heart|trái tim màu xanh dương|-tim|1E88E5
+green heart|trái tim màu xanh lá|-tim|43A047
+yellow heart|trái tim màu vàng|-tim|FDD835
+purple heart|trái tim màu tím|-tim|8E24AA
+orange heart|trái tim màu cam|-tim|FB8C00
+pink heart|trái tim màu hồng|-tim|F06292
+black heart|trái tim màu đen|-tim|111111
+white heart|trái tim màu trắng|-tim|FFFFFF
+brown heart|trái tim màu nâu|-tim|795548
+# Từ về màu sắc
+color|màu sắc|s:colored pencils assortment|9E9E9E
+rainbow|cầu vồng|Rainbow|87CEEB
+light color|màu sáng|-|FFF9C4
+dark color|màu tối|-|263238
+colorful|nhiều màu sặc sỡ|s:colorful balloons|FF4081
+paintbrush|cọ vẽ|Paintbrush|FFCC80
+crayon|bút sáp màu|Crayon|E53935
+colored pencil|bút chì màu|Colored pencil|FB8C00
+stripes|kẻ sọc|s:striped fabric|1E88E5
+polka dots|chấm bi|s:polka dot fabric|F06292

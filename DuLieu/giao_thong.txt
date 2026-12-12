@@ -1,0 +1,165 @@
+# Xe quen thuộc
+car|xe ô tô|
+bus|xe buýt|
+truck|xe tải|
+bicycle|xe đạp|
+motorbike|xe máy|
+taxi|xe taxi|
+van|xe tải nhỏ|Van
+scooter|xe tay ga|Scooter (motorcycle)
+train|tàu hỏa|Train
+airplane|máy bay|
+# Xe cứu giúp
+ambulance|xe cứu thương|
+fire engine|xe cứu hỏa|
+police car|xe cảnh sát|
+police motorcycle|mô tô cảnh sát|
+rescue boat|thuyền cứu hộ|
+lifeboat|xuồng cứu sinh|
+rescue helicopter|trực thăng cứu hộ|
+tow truck|xe kéo cứu hộ|
+air ambulance|máy bay cứu thương|
+fireboat|tàu cứu hỏa|
+# Xe công trường
+excavator|máy xúc|
+bulldozer|xe ủi|
+crane|xe cần cẩu|Crane (machine)
+dump truck|xe ben|
+concrete mixer|xe trộn bê tông|
+road roller|xe lu|
+forklift|xe nâng|
+loader|xe xúc lật|Loader (equipment)
+drilling rig|xe khoan|Drilling rig
+paver|xe rải nhựa đường|Paver (vehicle)
+# Xe làm việc
+tractor|máy kéo|
+combine harvester|máy gặt đập liên hợp|
+power tiller|máy cày tay|Two-wheel tractor
+garbage truck|xe chở rác|
+road sweeper|xe quét đường|Street sweeper
+water truck|xe chở nước|s:water tanker truck
+tanker truck|xe bồn|Tank truck
+car carrier|xe chở ô tô|
+snowplow|xe cào tuyết|
+mail truck|xe thư|s:postal delivery truck
+# Xe chở khách
+school bus|xe đưa đón học sinh|
+coach|xe khách|Coach (bus)
+minibus|xe buýt nhỏ|
+double-decker bus|xe buýt hai tầng|
+trolleybus|xe buýt điện|
+tram|xe điện mặt đất|Tram
+limousine|xe li mô din|
+shuttle bus|xe trung chuyển|s:shuttle bus
+sleeper bus|xe giường nằm|Sleeper bus
+tour bus|xe du lịch|Tour bus service
+# Các loại ô tô
+sedan|xe sê đan|
+sports car|ô tô thể thao|
+SUV|ô tô gầm cao|Sport utility vehicle
+jeep|xe gíp|Jeep
+pickup truck|xe bán tải|
+convertible|ô tô mui trần|Convertible
+racing car|xe đua|s:racing car track
+electric car|ô tô điện|
+camper van|xe cắm trại|
+trailer|xe rơ moóc|Trailer (vehicle)
+# Xe nhỏ
+tricycle|xe ba bánh|
+electric bicycle|xe đạp điện|
+mountain bike|xe đạp leo núi|
+cyclo|xe xích lô|Cycle rickshaw
+auto rickshaw|xe lam|Auto rickshaw
+kick scooter|xe trượt|
+skateboard|ván trượt|
+roller skates|giày trượt pa tanh|
+wheelchair|xe lăn|
+stroller|xe đẩy em bé|Baby transport
+# Trên đường ray
+subway|tàu điện ngầm|
+high-speed train|tàu cao tốc|
+steam train|tàu hơi nước|
+freight train|tàu chở hàng|
+monorail|tàu một ray|
+cable car|cáp treo|
+locomotive|đầu máy xe lửa|
+railway carriage|toa tàu|
+mountain railway|tàu leo núi|Mountain railway
+sky train|tàu trên cao|s:elevated train skytrain
+# Trên mặt nước 1
+boat|con thuyền|Boat
+ship|tàu thủy|
+sailboat|thuyền buồm|
+speedboat|xuồng cao tốc|
+ferry|phà|Ferry
+canoe|xuồng ca nô|
+kayak|thuyền kay ắc|
+yacht|du thuyền|
+submarine|tàu ngầm|
+raft|bè|Raft
+# Trên mặt nước 2
+cruise ship|tàu du lịch biển|
+cargo ship|tàu chở hàng trên biển|
+container ship|tàu công ten nơ|
+oil tanker|tàu chở dầu|
+fishing boat|thuyền đánh cá|
+rowing boat|thuyền chèo|
+tugboat|tàu kéo|
+warship|tàu chiến|
+aircraft carrier|tàu sân bay|
+jet ski|mô tô nước|
+# Trên bầu trời
+helicopter|máy bay trực thăng|
+jet|máy bay phản lực|Jet aircraft
+glider|tàu lượn|Glider (sailplane)
+hot air balloon|khinh khí cầu|
+airship|khí cầu|
+seaplane|thủy phi cơ|
+rocket|tên lửa|
+spaceship|tàu vũ trụ|
+parachute|cái dù nhảy|
+drone|máy bay không người lái|
+# Bến và trạm
+airport|sân bay|
+train station|nhà ga|
+bus stop|trạm xe buýt|
+harbor|bến cảng|
+gas station|trạm xăng|Filling station
+parking lot|bãi đỗ xe|Parking lot
+garage|nhà để xe|Garage (residential)
+runway|đường băng|Runway
+platform|sân ga|Railway platform
+ticket|tấm vé|s:train ticket
+# Đường sá
+road|con đường|s:country road asphalt
+street|đường phố|s:city street
+highway|đường cao tốc|
+bridge|cây cầu|
+tunnel|đường hầm|
+sidewalk|vỉa hè|
+crosswalk|vạch sang đường|
+intersection|ngã tư|
+roundabout|vòng xuyến|
+railway track|đường ray|Track (rail transport)
+# An toàn giao thông
+traffic light|đèn giao thông|
+red light|đèn đỏ|s:red traffic light
+yellow light|đèn vàng|s:yellow traffic light
+green light|đèn xanh|s:green traffic light
+stop sign|biển dừng lại|
+helmet|mũ bảo hiểm|Motorcycle helmet
+seat belt|dây an toàn|
+road sign|biển báo giao thông|Traffic sign
+one-way street|đường một chiều|s:one way traffic sign street
+speed limit|giới hạn tốc độ|s:speed limit sign
+# Bộ phận của xe
+wheel|bánh xe|s:car wheel
+tire|lốp xe|
+steering wheel|vô lăng|
+engine|động cơ|s:car engine bay
+headlight|đèn pha|Headlamp
+brake|phanh xe|Disc brake
+horn|còi xe|s:car horn steering wheel
+mirror|gương chiếu hậu|s:car side mirror
+seat|ghế ngồi|Car seat
+windshield|kính chắn gió|

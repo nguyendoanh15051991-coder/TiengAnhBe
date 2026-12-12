@@ -1,0 +1,165 @@
+# Số 0 đến 9
+zero|không|0
+one|một|1
+two|hai|2
+three|ba|3
+four|bốn|4
+five|năm|5
+six|sáu|6
+seven|bảy|7
+eight|tám|8
+nine|chín|9
+# Số 10 đến 19
+ten|mười|10
+eleven|mười một|11
+twelve|mười hai|12
+thirteen|mười ba|13
+fourteen|mười bốn|14
+fifteen|mười lăm|15
+sixteen|mười sáu|16
+seventeen|mười bảy|17
+eighteen|mười tám|18
+nineteen|mười chín|19
+# Số 20 đến 29
+twenty|hai mươi|20
+twenty-one|hai mươi mốt|21
+twenty-two|hai mươi hai|22
+twenty-three|hai mươi ba|23
+twenty-four|hai mươi bốn|24
+twenty-five|hai mươi lăm|25
+twenty-six|hai mươi sáu|26
+twenty-seven|hai mươi bảy|27
+twenty-eight|hai mươi tám|28
+twenty-nine|hai mươi chín|29
+# Số 30 đến 39
+thirty|ba mươi|30
+thirty-one|ba mươi mốt|31
+thirty-two|ba mươi hai|32
+thirty-three|ba mươi ba|33
+thirty-four|ba mươi bốn|34
+thirty-five|ba mươi lăm|35
+thirty-six|ba mươi sáu|36
+thirty-seven|ba mươi bảy|37
+thirty-eight|ba mươi tám|38
+thirty-nine|ba mươi chín|39
+# Số 40 đến 49
+forty|bốn mươi|40
+forty-one|bốn mươi mốt|41
+forty-two|bốn mươi hai|42
+forty-three|bốn mươi ba|43
+forty-four|bốn mươi bốn|44
+forty-five|bốn mươi lăm|45
+forty-six|bốn mươi sáu|46
+forty-seven|bốn mươi bảy|47
+forty-eight|bốn mươi tám|48
+forty-nine|bốn mươi chín|49
+# Số 50 đến 59
+fifty|năm mươi|50
+fifty-one|năm mươi mốt|51
+fifty-two|năm mươi hai|52
+fifty-three|năm mươi ba|53
+fifty-four|năm mươi bốn|54
+fifty-five|năm mươi lăm|55
+fifty-six|năm mươi sáu|56
+fifty-seven|năm mươi bảy|57
+fifty-eight|năm mươi tám|58
+fifty-nine|năm mươi chín|59
+# Số 60 đến 69
+sixty|sáu mươi|60
+sixty-one|sáu mươi mốt|61
+sixty-two|sáu mươi hai|62
+sixty-three|sáu mươi ba|63
+sixty-four|sáu mươi bốn|64
+sixty-five|sáu mươi lăm|65
+sixty-six|sáu mươi sáu|66
+sixty-seven|sáu mươi bảy|67
+sixty-eight|sáu mươi tám|68
+sixty-nine|sáu mươi chín|69
+# Số 70 đến 79
+seventy|bảy mươi|70
+seventy-one|bảy mươi mốt|71
+seventy-two|bảy mươi hai|72
+seventy-three|bảy mươi ba|73
+seventy-four|bảy mươi bốn|74
+seventy-five|bảy mươi lăm|75
+seventy-six|bảy mươi sáu|76
+seventy-seven|bảy mươi bảy|77
+seventy-eight|bảy mươi tám|78
+seventy-nine|bảy mươi chín|79
+# Số 80 đến 89
+eighty|tám mươi|80
+eighty-one|tám mươi mốt|81
+eighty-two|tám mươi hai|82
+eighty-three|tám mươi ba|83
+eighty-four|tám mươi bốn|84
+eighty-five|tám mươi lăm|85
+eighty-six|tám mươi sáu|86
+eighty-seven|tám mươi bảy|87
+eighty-eight|tám mươi tám|88
+eighty-nine|tám mươi chín|89
+# Số 90 đến 99
+ninety|chín mươi|90
+ninety-one|chín mươi mốt|91
+ninety-two|chín mươi hai|92
+ninety-three|chín mươi ba|93
+ninety-four|chín mươi bốn|94
+ninety-five|chín mươi lăm|95
+ninety-six|chín mươi sáu|96
+ninety-seven|chín mươi bảy|97
+ninety-eight|chín mươi tám|98
+ninety-nine|chín mươi chín|99
+# Số tròn trăm
+one hundred|một trăm|100
+two hundred|hai trăm|200
+three hundred|ba trăm|300
+four hundred|bốn trăm|400
+five hundred|năm trăm|500
+six hundred|sáu trăm|600
+seven hundred|bảy trăm|700
+eight hundred|tám trăm|800
+nine hundred|chín trăm|900
+one thousand|một nghìn|1000
+# Thứ tự 1 đến 10
+first|thứ nhất|1st
+second|thứ hai|2nd
+third|thứ ba|3rd
+fourth|thứ tư|4th
+fifth|thứ năm|5th
+sixth|thứ sáu|6th
+seventh|thứ bảy|7th
+eighth|thứ tám|8th
+ninth|thứ chín|9th
+tenth|thứ mười|10th
+# Thứ tự 11 đến 20
+eleventh|thứ mười một|11th
+twelfth|thứ mười hai|12th
+thirteenth|thứ mười ba|13th
+fourteenth|thứ mười bốn|14th
+fifteenth|thứ mười lăm|15th
+sixteenth|thứ mười sáu|16th
+seventeenth|thứ mười bảy|17th
+eighteenth|thứ mười tám|18th
+nineteenth|thứ mười chín|19th
+twentieth|thứ hai mươi|20th
+# Thứ tự 21 đến 30
+twenty-first|thứ hai mươi mốt|21st
+twenty-second|thứ hai mươi hai|22nd
+twenty-third|thứ hai mươi ba|23rd
+twenty-fourth|thứ hai mươi tư|24th
+twenty-fifth|thứ hai mươi lăm|25th
+twenty-sixth|thứ hai mươi sáu|26th
+twenty-seventh|thứ hai mươi bảy|27th
+twenty-eighth|thứ hai mươi tám|28th
+twenty-ninth|thứ hai mươi chín|29th
+thirtieth|thứ ba mươi|30th
+# Số lớn và số lượng
+two thousand|hai nghìn|2000
+five thousand|năm nghìn|5000
+ten thousand|mười nghìn|10000
+one hundred thousand|một trăm nghìn|100000
+one million|một triệu|1000000
+a half|một nửa|½
+a quarter|một phần tư|¼
+a pair|một đôi|2
+a dozen|một tá|12
+double|gấp đôi|×2

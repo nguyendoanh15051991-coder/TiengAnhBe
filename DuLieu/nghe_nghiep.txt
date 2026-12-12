@@ -1,0 +1,165 @@
+# Ở trường học
+teacher|giáo viên|s:teacher classroom children
+student|học sinh|s:students classroom
+principal|hiệu trưởng|s:school principal
+librarian|thủ thư|
+professor|giáo sư|
+tutor|gia sư|s:tutor teaching child
+school guard|bác bảo vệ trường học|s:school security guard
+school nurse|cô y tế trường học|School nursing
+preschool teacher|giáo viên mầm non|s:preschool teacher children
+coach|huấn luyện viên|s:sports coach children
+# Ở bệnh viện
+doctor|bác sĩ|s:doctor stethoscope patient
+nurse|y tá|s:nurse hospital uniform
+dentist|nha sĩ|
+pharmacist|dược sĩ|
+surgeon|bác sĩ phẫu thuật|s:surgeons operating room masks
+veterinarian|bác sĩ thú y|
+midwife|nữ hộ sinh|s:midwife with newborn baby
+paramedic|nhân viên cấp cứu|
+optician|thợ kính mắt|Optician
+pediatrician|bác sĩ nhi khoa|
+# An ninh và cứu hộ
+police officer|cảnh sát|
+firefighter|lính cứu hỏa|
+soldier|bộ đội|s:soldier uniform parade
+security guard|nhân viên bảo vệ|Security guard
+lifeguard|nhân viên cứu hộ bể bơi|Lifeguard
+detective|thám tử|
+judge|thẩm phán|
+lawyer|luật sư|
+traffic police|cảnh sát giao thông|s:traffic police officer directing
+rescue worker|nhân viên cứu nạn|s:rescue workers team
+# Ăn uống
+chef|bếp trưởng|
+cook|người nấu ăn|s:cook kitchen cooking
+baker|thợ làm bánh mì|Baker
+waiter|nam phục vụ bàn|Waiting staff
+waitress|nữ phục vụ bàn|s:waitress serving restaurant
+butcher|người bán thịt|Butcher
+barista|nhân viên pha cà phê|
+bartender|nhân viên pha chế|
+pastry chef|thợ làm bánh ngọt|
+food vendor|người bán đồ ăn|s:street food vendor
+# Đồng ruộng và thiên nhiên
+farmer|nông dân|Farmer
+fisherman|ngư dân|Fisherman
+gardener|người làm vườn|Gardener
+florist|người bán hoa|s:florist flower shop
+shepherd|người chăn cừu|
+beekeeper|người nuôi ong|
+forest ranger|kiểm lâm|Park ranger
+lumberjack|thợ đốn gỗ|
+breeder|người chăn nuôi|s:farmer feeding livestock
+miner|thợ mỏ|Miner
+# Xây dựng và sửa chữa
+builder|thợ xây|Construction worker
+carpenter|thợ mộc|
+painter|thợ sơn|House painter and decorator
+plumber|thợ sửa ống nước|
+electrician|thợ điện|
+welder|thợ hàn|
+architect|kiến trúc sư|
+engineer|kỹ sư|
+mechanic|thợ sửa máy|Auto mechanic
+tiler|thợ lát gạch|Tilesetter
+# Giao thông
+driver|tài xế|s:car driver steering wheel
+taxi driver|tài xế taxi|s:taxi driver
+bus driver|tài xế xe buýt|Bus driver
+truck driver|tài xế xe tải|Truck driver
+train driver|người lái tàu hỏa|Train driver
+pilot|phi công|s:airline pilot cockpit
+flight attendant|tiếp viên hàng không|
+sailor|thủy thủ|
+captain|thuyền trưởng|s:ship captain uniform
+delivery driver|người giao hàng|s:delivery man parcel
+# Khoa học và công nghệ
+scientist|nhà khoa học|
+astronaut|phi hành gia|
+programmer|lập trình viên|
+inventor|nhà phát minh|
+mathematician|nhà toán học|
+biologist|nhà sinh học|
+chemist|nhà hóa học|
+physicist|nhà vật lý|
+astronomer|nhà thiên văn học|
+archaeologist|nhà khảo cổ học|
+# Nghệ thuật
+artist|họa sĩ|
+singer|ca sĩ|s:singer microphone stage
+dancer|vũ công|s:dancer performing stage
+musician|nhạc công|
+actor|nam diễn viên|s:actor on stage theatre
+actress|nữ diễn viên|s:actress on stage theatre
+writer|nhà văn|s:writer writing desk
+poet|nhà thơ|s:poet reading poetry
+photographer|nhiếp ảnh gia|
+sculptor|nhà điêu khắc|
+# Sân khấu và âm nhạc
+pianist|nghệ sĩ piano|s:pianist playing piano
+guitarist|người chơi ghi ta|s:guitarist playing guitar
+drummer|tay trống|s:drummer drum kit
+violinist|nghệ sĩ vĩ cầm|s:violinist playing violin
+composer|nhà soạn nhạc|s:composer writing music
+conductor|nhạc trưởng|s:orchestra conductor
+magician|ảo thuật gia|
+clown|chú hề|
+acrobat|diễn viên nhào lộn|
+comedian|diễn viên hài|
+# Thể thao
+athlete|vận động viên|s:athlete running track
+footballer|cầu thủ bóng đá|s:football player match
+swimmer|vận động viên bơi lội|s:swimmer competition pool
+runner|vận động viên chạy|s:marathon runner
+cyclist|vận động viên xe đạp|s:cyclist racing
+tennis player|vận động viên quần vợt|s:tennis player match
+basketball player|cầu thủ bóng rổ|s:basketball player game
+boxer|võ sĩ quyền anh|s:boxing match
+gymnast|vận động viên thể dục dụng cụ|s:gymnast competition
+referee|trọng tài|Referee
+# Dịch vụ
+hairdresser|thợ làm tóc|
+barber|thợ cắt tóc nam|Barber
+tailor|thợ may|Tailor
+cleaner|nhân viên vệ sinh|s:cleaner mopping floor
+cashier|nhân viên thu ngân|Cashier
+shop assistant|nhân viên bán hàng|s:shop assistant store
+postman|người đưa thư|Mail carrier
+street sweeper|công nhân quét đường|
+babysitter|người trông trẻ|Babysitting
+housekeeper|người giúp việc|s:housekeeper cleaning room
+# Văn phòng
+office worker|nhân viên văn phòng|s:office worker computer desk
+secretary|thư ký|Secretary
+manager|quản lý|s:business meeting manager
+director|giám đốc|s:company director office
+accountant|kế toán|
+banker|nhân viên ngân hàng|s:bank teller counter
+receptionist|lễ tân|
+salesperson|nhân viên kinh doanh|Sales
+businessman|doanh nhân|Businessperson
+interpreter|phiên dịch viên|Language interpretation
+# Báo chí và truyền thông
+journalist|nhà báo|
+reporter|phóng viên|s:reporter microphone interview
+news anchor|người dẫn chương trình thời sự|News presenter
+film director|đạo diễn|
+cameraman|người quay phim|Camera operator
+editor|biên tập viên|s:editor working newsroom
+designer|nhà thiết kế|s:designer drawing sketches
+model|người mẫu|s:fashion show catwalk dress
+translator|biên dịch viên|
+publisher|nhà xuất bản|s:publishing house books office
+# Nghề thú vị khác
+tour guide|hướng dẫn viên du lịch|Tour guide
+zookeeper|người chăm sóc vườn thú|Zookeeper
+diver|thợ lặn|Underwater diving
+jeweler|thợ kim hoàn|
+shoemaker|thợ đóng giày|
+blacksmith|thợ rèn|
+potter|thợ gốm|s:potter pottery wheel
+weaver|thợ dệt|s:weaver loom
+locksmith|thợ khóa|
+mayor|thị trưởng|s:mayor ceremony

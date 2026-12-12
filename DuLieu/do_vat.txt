@@ -1,0 +1,165 @@
+# Phòng khách
+table|cái bàn|Table (furniture)
+chair|cái ghế|Chair
+sofa|ghế sô pha|
+television|ti vi|Television set
+lamp|cái đèn|s:table lamp
+clock|đồng hồ treo tường|s:wall clock
+picture|bức tranh|s:framed picture on wall
+vase|bình hoa|
+carpet|tấm thảm|
+curtain|rèm cửa|
+# Phòng ngủ
+bed|cái giường|
+pillow|cái gối|Pillow
+blanket|cái chăn|
+mattress|tấm nệm|
+wardrobe|tủ quần áo|
+drawer|ngăn kéo|
+mirror|cái gương|Mirror
+alarm clock|đồng hồ báo thức|
+mosquito net|cái màn|
+hanger|móc áo|Clothes hanger
+# Nhà bếp
+refrigerator|tủ lạnh|
+stove|bếp nấu|Kitchen stove
+oven|lò nướng|s:kitchen oven
+microwave|lò vi sóng|
+rice cooker|nồi cơm điện|
+blender|máy xay sinh tố|
+kettle|ấm đun nước|
+toaster|máy nướng bánh mì|
+sink|bồn rửa|Sink
+dishwasher|máy rửa bát|
+# Dụng cụ nấu ăn
+pot|cái nồi|s:cooking pot
+pan|cái chảo|Frying pan
+knife|con dao|Kitchen knife
+cutting board|cái thớt|
+spatula|cái xẻng lật|Spatula
+ladle|cái muôi|
+strainer|cái rây lọc|Sieve
+basket|cái giỏ|Basket
+lid|cái vung|s:pot lid
+apron|cái tạp dề|
+# Trên bàn ăn
+bowl|cái bát|Bowl
+plate|cái đĩa|Plate (dishware)
+spoon|cái thìa|
+fork|cái nĩa|
+chopsticks|đôi đũa|
+cup|cái tách|Teacup
+glass|cái ly|s:drinking glass water
+bottle|cái chai|s:glass bottle
+teapot|ấm trà|
+tray|cái khay|Tray
+# Phòng tắm
+toothbrush|bàn chải đánh răng|
+toothpaste|kem đánh răng|
+soap|xà phòng|
+shampoo|dầu gội đầu|
+towel|khăn tắm|
+comb|cái lược|
+shower|vòi hoa sen|s:shower head water
+bathtub|bồn tắm|s:empty bathtub bathroom
+toilet|bồn cầu|Flush toilet
+toilet paper|giấy vệ sinh|
+# Dọn dẹp
+broom|cái chổi|Broom
+mop|cây lau nhà|
+bucket|cái xô|
+dustpan|cái hót rác|
+trash can|thùng rác|
+vacuum cleaner|máy hút bụi|
+sponge|miếng bọt biển|
+rag|giẻ lau|s:cleaning cloth rag
+detergent|bột giặt|s:laundry detergent powder
+washing machine|máy giặt|
+# Đồ điện
+fan|quạt máy|s:electric fan
+air conditioner|máy lạnh|
+light bulb|bóng đèn|
+iron|bàn ủi|Clothes iron
+hair dryer|máy sấy tóc|
+heater|máy sưởi|s:electric heater
+socket|ổ cắm điện|AC power plugs and sockets
+plug|phích cắm|s:electric power plug
+switch|công tắc|Light switch
+battery|cục pin|s:AA batteries
+# Đồ dùng học tập
+book|quyển sách|Book
+notebook|quyển vở|
+pencil|bút chì|
+pen|bút mực|Ballpoint pen
+eraser|cục tẩy|
+ruler|thước kẻ|Ruler
+school bag|cặp sách|
+scissors|cái kéo|
+glue|keo dán|s:glue bottle school
+pencil case|hộp bút|
+# Đồ công nghệ
+phone|điện thoại|Smartphone
+computer|máy vi tính|Desktop computer
+laptop|máy tính xách tay|
+tablet|máy tính bảng|Tablet computer
+keyboard|bàn phím|Computer keyboard
+computer mouse|chuột máy tính|Computer mouse
+headphones|tai nghe|
+camera|máy ảnh|
+radio|cái đài|Radio receiver
+remote control|điều khiển từ xa|
+# Quần áo
+shirt|áo sơ mi|Dress shirt
+T-shirt|áo thun|
+pants|quần dài|Trousers
+shorts|quần đùi|Shorts
+dress|váy liền|Dress
+skirt|chân váy|
+jacket|áo khoác|
+sweater|áo len|Sweater
+pajamas|đồ ngủ|
+uniform|đồng phục|s:school uniform clothes
+# Giày dép và phụ kiện
+shoes|đôi giày|Shoe
+sandals|đôi dép quai hậu|
+flip-flops|đôi dép tông|
+boots|đôi ủng|
+socks|đôi tất|
+hat|cái mũ|Hat
+gloves|găng tay|
+scarf|khăn quàng cổ|Scarf
+belt|thắt lưng|Belt (clothing)
+glasses|kính mắt|
+# Đồ mang theo
+umbrella|cái ô|Umbrella
+raincoat|áo mưa|
+wallet|cái ví|
+handbag|túi xách|
+suitcase|va li|
+key|chìa khóa|
+lock|ổ khóa|Padlock
+watch|đồng hồ đeo tay|Watch
+face mask|khẩu trang|Surgical mask
+water bottle|bình nước|Water bottle
+# Dụng cụ
+hammer|cái búa|
+nail|cái đinh|Nail (fastener)
+screwdriver|tua vít|
+saw|cái cưa|Saw
+ladder|cái thang|
+rope|dây thừng|
+flashlight|đèn pin|
+needle|cây kim|Sewing needle
+thread|sợi chỉ|Thread (yarn)
+tape|băng dính|Adhesive tape
+# Nhà cửa và đồ chơi
+door|cửa ra vào|
+window|cửa sổ|
+stairs|cầu thang|Stairs
+shelf|cái kệ|Shelf (storage)
+box|cái hộp|Box
+candle|cây nến|
+toy|đồ chơi|Toy
+doll|búp bê|Doll
+ball|quả bóng|Ball
+teddy bear|gấu bông|
