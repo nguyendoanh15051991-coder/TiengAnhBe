@@ -6,7 +6,10 @@ struct HocTuView: View {
 
     @StateObject private var docTu = DocTu()
     @State private var viTri = 0
+    @State private var tuDong = true
+    @State private var moCaiDat = false
     @Environment(\.dismiss) private var dismiss
+    @Environment(\.scenePhase) private var scenePhase
 
     init(chuDe: ChuDe, bai: BaiHoc) {
         self.chuDe = chuDe
@@ -14,6 +17,7 @@ struct HocTuView: View {
     }
 
     private var tu: TuVung { bai.tu[viTri] }
+    private var tuCuoi: Bool { viTri == bai.tu.count - 1 }
 
     var body: some View {
         VStack(spacing: 16) {
@@ -26,7 +30,7 @@ struct HocTuView: View {
                 .padding(12)
                 .background(Color(.secondarySystemGroupedBackground))
                 .cornerRadius(24)
-                .onTapGesture { docTu.doc(tu) }
+                .onTapGesture { phat(viTri) }
 
             VStack(spacing: 4) {
                 Text(tu.anh)
@@ -38,13 +42,14 @@ struct HocTuView: View {
             .multilineTextAlignment(.center)
             .minimumScaleFactor(0.6)
 
-            HStack(spacing: 28) {
+            HStack(spacing: 20) {
                 nut("chevron.left") { chuyen(-1) }
                     .disabled(viTri == 0)
                     .opacity(viTri == 0 ? 0.3 : 1)
-                nut("speaker.wave.2.fill") { docTu.doc(tu) }
-                nut(viTri == bai.tu.count - 1 ? "checkmark" : "chevron.right") {
-                    if viTri == bai.tu.count - 1 { dismiss() } else { chuyen(1) }
+                nut(tuDong ? "pause.fill" : "play.fill") { batTatTuDong() }
+                nut("speaker.wave.2.fill") { phat(viTri) }
+                nut(tuCuoi ? "checkmark" : "chevron.right") {
+                    if tuCuoi { dismiss() } else { chuyen(1) }
                 }
             }
         }
@@ -52,12 +57,57 @@ struct HocTuView: View {
         .background(Color(.systemGroupedBackground))
         .navigationTitle(bai.ten)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            Button {
+                docTu.dung()
+                moCaiDat = true
+            } label: {
+                Image(systemName: "gearshape.fill")
+            }
+        }
+        .sheet(isPresented: $moCaiDat, onDismiss: { if tuDong { phat(viTri) } }) {
+            CaiDatView()
+        }
         .gesture(DragGesture(minimumDistance: 40).onEnded { keo in
             chuyen(keo.translation.width < 0 ? 1 : -1)
         })
-        .onAppear { docTu.doc(tu) }
-        .onChange(of: viTri) { _ in docTu.doc(tu) }
-        .onDisappear { docTu.dung() }
+        .onAppear {
+            UIApplication.shared.isIdleTimerDisabled = true  // không tắt màn hình khi đang học
+            phat(viTri)
+        }
+        .onChange(of: viTri) { moi in phat(moi) }
+        .onChange(of: scenePhase) { trangThai in
+            if trangThai != .active {
+                docTu.dung()
+            } else if tuDong && !moCaiDat {
+                phat(viTri)
+            }
+        }
+        .onDisappear {
+            UIApplication.shared.isIdleTimerDisabled = false
+            docTu.dung()
+        }
+    }
+
+    private func phat(_ i: Int) {
+        docTu.doc(bai.tu[i]) {
+            guard tuDong else { return }
+            if i < bai.tu.count - 1 {
+                viTri = i + 1
+            } else {
+                tuDong = false  // hết bài thì dừng
+            }
+        }
+    }
+
+    private func batTatTuDong() {
+        if tuDong {
+            tuDong = false
+            docTu.dung()
+        } else {
+            tuDong = true
+            if tuCuoi { viTri = 0 } else { phat(viTri) }
+        }
     }
 
     private func chuyen(_ buoc: Int) {
@@ -68,9 +118,9 @@ struct HocTuView: View {
     private func nut(_ bieuTuong: String, hanhDong: @escaping () -> Void) -> some View {
         Button(action: hanhDong) {
             Image(systemName: bieuTuong)
-                .font(.title.bold())
+                .font(.title2.bold())
                 .foregroundColor(.white)
-                .frame(width: 72, height: 72)
+                .frame(width: 64, height: 64)
                 .background(chuDe.mau)
                 .clipShape(Circle())
         }

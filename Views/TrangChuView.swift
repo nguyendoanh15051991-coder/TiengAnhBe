@@ -3,6 +3,8 @@ import SwiftUI
 struct TrangChuView: View {
     private let cot = [GridItem(.flexible(), spacing: 14), GridItem(.flexible(), spacing: 14)]
 
+    @State private var moCaiDat = false
+
     var body: some View {
         NavigationStack {
             ScrollView {
@@ -34,6 +36,12 @@ struct TrangChuView: View {
                     .foregroundColor(.secondary)
             }
             .navigationTitle("Bé Học Tiếng Anh")
+            .toolbar {
+                Button { moCaiDat = true } label: {
+                    Image(systemName: "gearshape.fill")
+                }
+            }
+            .sheet(isPresented: $moCaiDat) { CaiDatView() }
         }
     }
 }
