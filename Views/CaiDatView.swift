@@ -6,6 +6,8 @@ struct CaiDatView: View {
     @AppStorage(KhoaCaiDat.tocDo) private var tocDo = 1.0
     @AppStorage(KhoaCaiDat.giongAnh) private var giongAnh = ""
     @AppStorage(KhoaCaiDat.giongViet) private var giongViet = ""
+    @AppStorage(KhoaCaiDat.amLuongViet) private var amLuongViet = AmLuongMacDinh.viet
+    @AppStorage(KhoaCaiDat.amLuongAnh) private var amLuongAnh = AmLuongMacDinh.anh
     @StateObject private var docThu = DocTu()
     @Environment(\.dismiss) private var dismiss
 
@@ -30,6 +32,16 @@ struct CaiDatView: View {
                 }
 
                 Section {
+                    thanhAmLuong("Tiếng Việt", giaTri: $amLuongViet)
+                    thanhAmLuong("Tiếng Anh", giaTri: $amLuongAnh)
+                    Button("Nghe thử để so sánh") { ngheThu() }
+                } header: {
+                    Text("Âm lượng")
+                } footer: {
+                    Text("100% là mức to nhất. Muốn tiếng Anh nổi hơn: giảm tiếng Việt, rồi tăng âm lượng iPhone.")
+                }
+
+                Section {
                     chonGiong("Tiếng Anh", maNgonNgu: ["en-US", "en-GB", "en-AU"], chon: $giongAnh)
                     chonGiong("Tiếng Việt", maNgonNgu: ["vi-VN"], chon: $giongViet)
                 } header: {
@@ -38,9 +50,7 @@ struct CaiDatView: View {
                     Text("Muốn thêm giọng: Cài đặt iPhone → Trợ năng → Nội dung được đọc → Giọng nói, rồi tải giọng tiếng Anh hoặc tiếng Việt.")
                 }
 
-                Button("Nghe thử") {
-                    docThu.doc(TuVung(anh: "elephant", viet: "con voi", nguon: "", maMau: nil))
-                }
+                Button("Nghe thử") { ngheThu() }
             }
             .navigationTitle("Cài đặt giọng đọc")
             .navigationBarTitleDisplayMode(.inline)
@@ -48,6 +58,23 @@ struct CaiDatView: View {
                 Button("Xong") { dismiss() }
             }
             .onDisappear { docThu.dung() }
+        }
+    }
+
+    private func ngheThu() {
+        docThu.doc(TuVung(anh: "elephant", viet: "con voi", nguon: "", maMau: nil))
+    }
+
+    private func thanhAmLuong(_ ten: String, giaTri: Binding<Double>) -> some View {
+        VStack(alignment: .leading) {
+            Text("\(ten): \(Int((giaTri.wrappedValue * 100).rounded()))%")
+            Slider(value: giaTri, in: 0.2...1.0, step: 0.1) {
+                Text(ten)
+            } minimumValueLabel: {
+                Image(systemName: "speaker.fill")
+            } maximumValueLabel: {
+                Image(systemName: "speaker.wave.3.fill")
+            }
         }
     }
 
