@@ -5,6 +5,7 @@ Cột thứ 3 trong DuLieu/*.txt quyết định ảnh:
   (trống)        ảnh đại diện bài Wikipedia tiếng Anh trùng với từ
   Tên bài        ảnh đại diện của bài Wikipedia đó
   s:từ khóa      tìm ảnh trên Wikimedia Commons
+  f:Tên file     lấy đúng file đó trên Wikimedia Commons
   - hoặc -tim    không tải, app tự vẽ
 """
 import glob, html, json, os, re, sys, time, urllib.parse, urllib.request
@@ -81,6 +82,9 @@ def tu_wikipedia(ten_bai):
 
 
 def tim_anh(tu, nguon):
+    if nguon.startswith("f:"):
+        d = api("commons.wikimedia.org", titles="File:" + nguon[2:], **INFO)
+        return chon(d.get("query", {}).get("pages", []))
     if nguon.startswith("s:"):
         return tim_commons(nguon[2:])
     ten_bai = nguon or tu[0].upper() + tu[1:]
